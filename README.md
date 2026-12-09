@@ -162,3 +162,5 @@ scripts/generate-secrets.ps1   JWT ve VAPID anahtarı üretici
 - **Bildirim gelmiyor:** Üst bardaki 🔔 Test'e basın. "VAPID ayarları eksik" derse 3 VAPID değişkenini kontrol edin. iPhone'da uygulamanın Ana Ekran'dan açıldığından emin olun.
 - **"● Canlı" yazmıyor:** Supabase anon anahtarını ve `schema.sql`'in çalıştırıldığını kontrol edin. Canlı bağlantı olmasa da listeler 20-30 saniyede bir kendini yeniler.
 - **Depoda ses çalmıyor:** Tarayıcılar sesi ancak bir dokunuştan sonra açar; ekrana bir kez dokunun ya da **Sesi Test Et**'e basın.
+
+- 
